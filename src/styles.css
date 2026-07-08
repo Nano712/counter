@@ -1,0 +1,29 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.counter {
+  background-color: rgb(206, 219, 255);
+  width: 500px;
+  height: 500px;
+}
+
+.buttonContainer {
+  display: flex;
+  gap: 10px;
+}
+
+.sumButton {
+  border: none;
+  border-radius: 8px;
+  height: 30px;
+  width: 300px;
+  font-size: 1.2rem;
+}
+
+.sumButton:hover {
+  cursor: pointer;
+  background-color: rgb(121, 129, 149);
+  color: #fff;
+}
